@@ -1,5 +1,5 @@
 {
- "generado": 1796944920261,
+ "generado": 1797033068438,
  "aparatos": [
   {
    "empresa": "lucas",
@@ -691,10 +691,10 @@
    "marca": "NAYZA",
    "disp": "Android",
    "instalada": true,
-   "ver": "v256",
+   "ver": "v257",
    "cta": "e60db",
    "mio": false,
-   "ultimo": 1795639482838,
+   "ultimo": 1797023192864,
    "ultimoQue": "abre",
    "dias": {
     "2026-11-24": {
@@ -711,17 +711,30 @@
      "mandar": 1,
      "mandado": 1,
      "borra": 1
+    },
+    "2026-12-11": {
+     "abre": 5,
+     "nuevo": 1,
+     "voz": 1,
+     "dicta": 2,
+     "partidas": 4,
+     "sinPrecio": 1,
+     "mandar": 2,
+     "mandado": 1,
+     "borra": 1
     }
    },
    "total": {
-    "abre": 21,
-    "nuevo": 3,
+    "abre": 26,
+    "nuevo": 4,
     "agenda": 1,
-    "dicta": 5,
-    "partidas": 5,
-    "mandar": 1,
-    "mandado": 1,
-    "borra": 1
+    "dicta": 7,
+    "partidas": 9,
+    "mandar": 3,
+    "mandado": 2,
+    "borra": 2,
+    "voz": 1,
+    "sinPrecio": 1
    },
    "presupuestos": 1,
    "mandados": 0,
@@ -885,6 +898,66 @@
     },
     {
      "t": 1795639482838,
+     "q": "abre"
+    },
+    {
+     "t": 1797000950829,
+     "q": "abre"
+    },
+    {
+     "t": 1797000953830,
+     "q": "abre"
+    },
+    {
+     "t": 1797000960480,
+     "q": "nuevo"
+    },
+    {
+     "t": 1797001049261,
+     "q": "voz"
+    },
+    {
+     "t": 1797001103273,
+     "q": "dicta",
+     "n": 2,
+     "c": 1,
+     "w": 23,
+     "v": 1
+    },
+    {
+     "t": 1797001254632,
+     "q": "mandar"
+    },
+    {
+     "t": 1797001283376,
+     "q": "mandar"
+    },
+    {
+     "t": 1797001302182,
+     "q": "dicta",
+     "n": 2,
+     "c": 0,
+     "w": 22,
+     "v": 0
+    },
+    {
+     "t": 1797001302975,
+     "q": "mandado"
+    },
+    {
+     "t": 1797001516337,
+     "q": "borra"
+    },
+    {
+     "t": 1797001630474,
+     "q": "abre"
+    },
+    {
+     "t": 1797023164678,
+     "q": "abre"
+    },
+    {
+     "t": 1797023192864,
      "q": "abre"
     }
    ]
